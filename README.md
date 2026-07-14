@@ -1,0 +1,4 @@
+Dataset 
+The dataset is too large to store in this repositary.
+Download the PlantVillage dataset from Kaggle:
+https://www.kaggle.com/datasets/mohitsingh1804/plantvillage?utm_source=chatgpt.com
